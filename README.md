@@ -2,6 +2,11 @@
 
 A full-stack Mini Social Post web application built with **React.js (Vite + Material UI)**, **Node.js + Express**, and **MongoDB**, inspired by the Social Page of the TaskPlanet app.
 
+## Live Deployment
+
+- **Frontend (Vercel):** https://social-media-plat-two.vercel.app
+- **Backend API (Render):** https://socialmediaplat-5.onrender.com
+
 ## Features
 
 - **Account Creation & Auth**: Simple Sign Up and Login with `username`, `email`, and `password` (JWT authentication + bcryptjs password hashing).
